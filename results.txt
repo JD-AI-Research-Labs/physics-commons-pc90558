@@ -1,0 +1,2 @@
+19683 Fourier-mode triples passed
+100 symmetrized energy identities passed
